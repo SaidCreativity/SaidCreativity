@@ -8,7 +8,7 @@ Software Engineer and digital creator based in Mogadishu, Somalia.
 - 🎓 BSE in Software Engineering, Amoud University (2025)
 - 💼 Open to software, web development, design and content roles
 - 📫 saciidabdirizaak@gmail.com
-- 🔗 LinkedIn: https://www.linkedin.com/in/saciid-abdirizaak
+- 🔗 LinkedIn: https://www.linkedin.com/in/said-abdirizaak
 
 ## Tech Stack
 PHP • Laravel • React • JavaScript • HTML5 • CSS3 • Tailwind CSS • MySQL • Firebase • Git & GitHub
