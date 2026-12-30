@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Said Abdirizak 👋
 
-<!--
-**AhmetCreativity/AhmetCreativity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer and digital creator based in Mogadishu, Somalia.
 
-Here are some ideas to get you started:
+- 🔭 Building web applications with PHP/Laravel, React, JavaScript, MySQL and Firebase
+- 🎨 Graphic design, motion graphics, short-form video and content creation
+- 📊 Data analysis and Excel
+- 🎓 BSE in Software Engineering, Amoud University (2025)
+- 💼 Open to software, web development, design and content roles
+- 📫 saciidabdirizaak@gmail.com
+- 🔗 LinkedIn: https://www.linkedin.com/in/saciid-abdirizaak
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+PHP • Laravel • React • JavaScript • HTML5 • CSS3 • Tailwind CSS • MySQL • Firebase • Git & GitHub
